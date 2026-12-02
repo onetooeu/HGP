@@ -1,6 +1,6 @@
 {
   "schema_version": "hgpedu.onetoo.status.v2",
-  "generated_utc": "2026-12-01T02:22:19Z",
+  "generated_utc": "2026-12-02T02:21:50Z",
   "publisher": {
     "name": "HGPEdu",
     "domain": "hgpedu.eu",
@@ -15,7 +15,7 @@
       "status": "missing",
       "status_raw": "missing",
       "http": 200,
-      "checked_utc": "2026-12-01T01:57:49Z"
+      "checked_utc": "2026-12-02T02:21:50Z"
     }
   }
 }
